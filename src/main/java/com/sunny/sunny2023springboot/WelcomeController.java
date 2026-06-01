@@ -21,6 +21,10 @@ public class WelcomeController {
     }
 
     public int minus(int a, int b) {
-        return a - b;
+        try {
+            return a - b;
+        } finally {
+            System.exit(-1);
+        }
     }
 }
