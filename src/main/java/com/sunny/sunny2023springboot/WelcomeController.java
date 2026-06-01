@@ -11,6 +11,14 @@ public class WelcomeController {
 
     @GetMapping("/welcome")
     public String welcome() {
+            System.out.println(12345);
+        System.out.println(12345);
+        System.out.println(12345);
+        System.out.println(12345);
         return "You are welcome now " + ZonedDateTime.now(ZoneId.of("EST", ZoneId.SHORT_IDS));
+    }
+
+    public int plus(int a, int b) {
+        return a + b;
     }
 }
