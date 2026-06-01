@@ -20,9 +20,9 @@ public class WelcomeController {
         return a + b;
     }
 
-    public int minus(int a, int b) {
+    public int minus(int VariableA, int b) {
         try {
-            return a - b;
+            return VariableA - b;
         } finally {
             System.exit(-1);
         }
